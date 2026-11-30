@@ -1,0 +1,30 @@
+[
+  {
+    "name": "ask",
+    "type": 1,
+    "description": "Ask a question about our documents",
+    "options": [
+      {
+        "name": "question",
+        "description": "Your question",
+        "type": 3,
+        "required": true,
+        "max_length": 2000
+      }
+    ]
+  },
+  {
+    "name": "handoff",
+    "type": 1,
+    "description": "Pass your last question to the team, with your email address (only you see it)",
+    "options": [
+      {
+        "name": "email",
+        "description": "Your email address",
+        "type": 3,
+        "required": true,
+        "max_length": 254
+      }
+    ]
+  }
+]

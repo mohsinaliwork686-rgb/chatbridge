@@ -1,0 +1,8 @@
+{
+  "_fixture": "Discord PING interaction (type 1), from the Interaction object on docs.discord.com/developers/interactions/receiving-and-responding",
+  "id": "1311000000000000001",
+  "application_id": "1310000000000000000",
+  "type": 1,
+  "token": "A_UNIQUE_TOKEN_PING",
+  "version": 1
+}
