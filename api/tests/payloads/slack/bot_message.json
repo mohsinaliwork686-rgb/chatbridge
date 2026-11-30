@@ -1,0 +1,27 @@
+{
+  "_fixture": "Slack message event with subtype bot_message, as on docs.slack.dev/reference/events/message/bot_message, in a direct message",
+  "token": "XXYYZZ",
+  "team_id": "T123ABC456",
+  "api_app_id": "A123ABC456",
+  "event": {
+    "type": "message",
+    "subtype": "bot_message",
+    "ts": "1358877455.000010",
+    "text": "The documents I answer from don't cover that.",
+    "bot_id": "BB12033",
+    "channel": "D024BE91L",
+    "channel_type": "im",
+    "username": "chatbridge",
+    "icons": {}
+  },
+  "type": "event_callback",
+  "authorizations": [
+    {
+      "team_id": "T123ABC456",
+      "is_bot": false,
+      "is_enterprise_install": false
+    }
+  ],
+  "event_id": "Ev123BOT456",
+  "event_time": 123456789
+}

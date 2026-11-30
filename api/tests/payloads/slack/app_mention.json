@@ -1,0 +1,25 @@
+{
+  "_fixture": "Slack app_mention event_callback, shaped like 'Standard app mention when your app is already in channel' on docs.slack.dev/reference/events/app_mention",
+  "token": "ZZZZZZWSxiZZZ2yIvs3peJ",
+  "team_id": "T123ABC456",
+  "api_app_id": "A123ABC456",
+  "event": {
+    "type": "app_mention",
+    "user": "U123ABC456",
+    "text": "<@U0LAN0Z89> when are you open on Sunday?",
+    "ts": "1515449522.000016",
+    "channel": "C123ABC456",
+    "event_ts": "1515449522000016"
+  },
+  "type": "event_callback",
+  "event_id": "Ev123ABC456",
+  "event_time": 1515449522000016,
+  "authorizations": [
+    {
+      "team_id": "T123ABC456",
+      "user_id": "U0LAN0Z89",
+      "is_bot": true,
+      "is_enterprise_install": false
+    }
+  ]
+}
