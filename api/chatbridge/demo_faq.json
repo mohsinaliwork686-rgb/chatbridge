@@ -1,0 +1,151 @@
+{
+  "_about": "The built-in answerer's FAQ: Quillbrook Cycles, the made-up bike shop from grounded's demo handbook. Each answer restates a passage of that handbook, which is the source shown under it. Point CHATBRIDGE_FAQ at your own file in the same shape.",
+  "entries": [
+    {
+      "keywords": ["return", "refund", "money back", "receipt", "send back"],
+      "answer": "You can return most items within 30 days of purchase for a full refund. They need to be unused and in their original packaging, with your receipt or order number. Refunds go back to the original payment method within 5 working days of us receiving the item.",
+      "source": {
+        "title": "Returns and refunds",
+        "section": "Returning something you bought",
+        "snippet": "You can return most items within 30 days of purchase for a full refund. Items must be unused and in their original packaging, and you need your receipt or order number."
+      }
+    },
+    {
+      "keywords": ["sale", "store credit", "reduced", "discounted"],
+      "answer": "Items bought in a sale can be returned within 14 days instead of 30. They're refunded as store credit rather than money, unless they're faulty.",
+      "source": {
+        "title": "Returns and refunds",
+        "section": "Sale items",
+        "snippet": "Items bought in a sale can be returned within 14 days instead of 30. They are refunded as store credit, not money, unless they are faulty."
+      }
+    },
+    {
+      "keywords": ["bike", "ridden", "km", "ride"],
+      "requires": ["return", "refund", "send back", "money back"],
+      "answer": "A bike can be returned within 30 days if it has been ridden less than 50 km. Bikes ridden further than that can't be returned, but they're still covered by the warranty.",
+      "source": {
+        "title": "Returns and refunds",
+        "section": "Bikes",
+        "snippet": "A bike can be returned within 30 days if it has been ridden less than 50 km. Bikes ridden further than that can't be returned, but they are still covered by the warranty."
+      }
+    },
+    {
+      "keywords": ["helmet", "custom", "built to order", "cut to size", "worn"],
+      "answer": "Helmets that have been worn can't be returned, for hygiene and safety reasons, and neither can custom builds, wheels built to order or anything cut to size, such as a steerer tube or brake cable.",
+      "source": {
+        "title": "Returns and refunds",
+        "section": "What can't be returned",
+        "snippet": "Helmets that have been worn can't be returned, for hygiene and safety reasons. Custom builds, wheels built to order and anything we have cut to size, such as a steerer tube or brake cable, can't be returned either."
+      }
+    },
+    {
+      "keywords": ["warranty", "guarantee", "frame", "carbon", "covered"],
+      "answer": "Frames are covered for 2 years from the date of purchase against defects in materials and workmanship, and carbon frames for 5 years. Parts and components such as gears, brakes and wheels are covered for 90 days.",
+      "source": {
+        "title": "Quillbrook Cycles warranty booklet",
+        "section": "Frames, page 1",
+        "snippet": "Frames are covered for 2 years from the date of purchase against defects in materials and workmanship. Carbon frames are covered for 5 years."
+      }
+    },
+    {
+      "keywords": ["battery", "batteries", "charge", "cycles"],
+      "answer": "E-bike batteries are covered for 1 year or 500 full charge cycles, whichever comes first. A battery that holds less than 70% of its original charge in that time is replaced.",
+      "source": {
+        "title": "Quillbrook Cycles warranty booklet",
+        "section": "E-bike batteries, page 1",
+        "snippet": "E-bike batteries are covered for 1 year or 500 full charge cycles, whichever comes first. A battery that holds less than 70% of its original charge within that time is replaced."
+      }
+    },
+    {
+      "keywords": ["claim", "inspect", "broken", "faulty", "defect"],
+      "answer": "Bring the bike and your receipt to the shop. We inspect it within 3 working days and tell you what we can do. You need your receipt for every warranty claim.",
+      "source": {
+        "title": "Quillbrook Cycles warranty booklet",
+        "section": "Making a claim, page 2",
+        "snippet": "Bring the bike and your receipt to the shop. We inspect it within 3 working days and tell you what we can do."
+      }
+    },
+    {
+      "keywords": ["delivery", "deliver", "shipping", "postage", "standard delivery", "next-day", "next day", "arrive"],
+      "answer": "Standard delivery takes 3 to 5 working days and costs £4.95, or nothing on orders over £50. Next-day delivery costs £9.95 if you order by 2pm on a working day. Bike delivery is always free.",
+      "source": {
+        "title": "Shipping",
+        "section": "Delivery options and costs",
+        "snippet": "Standard delivery takes 3 to 5 working days and costs £4.95. Standard delivery is free on orders over £50. Next-day delivery costs £9.95 if you order by 2pm on a working day."
+      }
+    },
+    {
+      "keywords": ["deliver to", "abroad", "international", "overseas", "ireland", "europe", "outside the uk", "highlands", "islands"],
+      "answer": "We deliver to addresses in the United Kingdom only, including the Scottish Highlands and the islands, where delivery takes 2 extra working days.",
+      "source": {
+        "title": "Shipping",
+        "section": "Where we deliver",
+        "snippet": "We deliver to addresses in the United Kingdom only, including the Scottish Highlands and the islands, where delivery takes 2 extra working days."
+      }
+    },
+    {
+      "keywords": ["collect", "click and collect", "pick up", "pickup"],
+      "answer": "You can order online and collect from the shop, usually the next working day. We hold orders for 14 days.",
+      "source": {
+        "title": "Shipping",
+        "section": "Click and collect",
+        "snippet": "You can order online and collect from the shop, usually the next working day. We hold orders for 14 days."
+      }
+    },
+    {
+      "keywords": ["open", "opening", "hours", "close", "closed", "sunday", "saturday", "bank holiday"],
+      "answer": "The shop is open Monday to Saturday from 9am to 6pm, and on Sunday from 10am to 4pm. It's closed on bank holidays.",
+      "source": {
+        "title": "Visiting the shop",
+        "section": "Opening hours",
+        "snippet": "Monday to Saturday, 9am to 6pm. Sunday, 10am to 4pm. Closed on bank holidays."
+      }
+    },
+    {
+      "keywords": ["where", "address", "parking", "park", "located", "find you"],
+      "answer": "Quillbrook Cycles is at 14 Mill Lane, Ashworth. There are four free parking spaces behind the shop and a covered bike rack at the front.",
+      "source": {
+        "title": "Visiting the shop",
+        "section": "Where we are",
+        "snippet": "Quillbrook Cycles, 14 Mill Lane, Ashworth. There are four free parking spaces behind the shop and a covered bike rack at the front."
+      }
+    },
+    {
+      "keywords": ["test ride", "try", "test"],
+      "answer": "You can test ride any bike in stock. Bring a photo ID, and book ahead at weekends.",
+      "source": {
+        "title": "Visiting the shop",
+        "section": "Test rides",
+        "snippet": "You can test ride any bike in stock. Bring a photo ID, and book ahead at weekends."
+      }
+    },
+    {
+      "keywords": ["service", "servicing", "repair", "puncture", "tune", "price", "cost"],
+      "answer": "A basic service costs £45 and a full service £95; a puncture repair is £12 and done while you wait, usually within 20 minutes. Parts are charged on top, and we always ask before fitting a part that costs more than £20.",
+      "source": {
+        "title": "Repairs and servicing",
+        "section": "Services and prices",
+        "snippet": "A basic service costs £45. A full service costs £95. A puncture repair costs £12 and is done while you wait, usually within 20 minutes."
+      }
+    },
+    {
+      "keywords": ["book", "booking", "appointment", "how long", "finished", "ready"],
+      "requires": ["service", "servicing", "repair", "book", "booking", "appointment"],
+      "answer": "Book a service online or in the shop. Most services are finished within 3 working days; in March, April and May, our busiest months, it can take up to 7.",
+      "source": {
+        "title": "Repairs and servicing",
+        "section": "Booking",
+        "snippet": "Book a service online or in the shop. Most services are finished within 3 working days. In March, April and May, our busiest months, it can take up to 7 working days."
+      }
+    },
+    {
+      "keywords": ["member", "membership", "club", "join", "members"],
+      "answer": "Quillbrook Club membership costs £20 a year. Members get 10% off parts and accessories (not bikes or servicing), a free safety check once a year, and early access to sales.",
+      "source": {
+        "title": "Quillbrook Club membership",
+        "section": "What you get",
+        "snippet": "10% off parts and accessories. The discount doesn't apply to bikes or to servicing. A free safety check once a year. Early access to our sales, one day before everyone else."
+      }
+    }
+  ]
+}
