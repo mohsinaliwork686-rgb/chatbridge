@@ -1,0 +1,12 @@
+{
+  "_fixture": "Telegram Update with edited_message instead of message, from core.telegram.org/bots/api",
+  "update_id": 731450004,
+  "edited_message": {
+    "message_id": 1365,
+    "from": {"id": 1111111, "is_bot": false, "first_name": "Jo"},
+    "chat": {"id": 1111111, "first_name": "Jo", "type": "private"},
+    "date": 1764417600,
+    "edit_date": 1764417700,
+    "text": "When are you open on Saturday?"
+  }
+}

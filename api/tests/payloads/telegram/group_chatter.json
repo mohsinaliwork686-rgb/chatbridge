@@ -1,0 +1,11 @@
+{
+  "_fixture": "Telegram Update with an ordinary group message that isn't a command, from core.telegram.org/bots/api",
+  "update_id": 731450003,
+  "message": {
+    "message_id": 89,
+    "from": {"id": 2222222, "is_bot": false, "first_name": "Sam"},
+    "chat": {"id": -1001234567890, "title": "Quillbrook riders", "type": "supergroup"},
+    "date": 1764417670,
+    "text": "anyone riding on Saturday?"
+  }
+}

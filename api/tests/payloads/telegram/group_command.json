@@ -1,0 +1,12 @@
+{
+  "_fixture": "Telegram Update with a /ask bot_command in a supergroup (MessageEntity type bot_command), from core.telegram.org/bots/api",
+  "update_id": 731450002,
+  "message": {
+    "message_id": 88,
+    "from": {"id": 2222222, "is_bot": false, "first_name": "Sam"},
+    "chat": {"id": -1001234567890, "title": "Quillbrook riders", "type": "supergroup"},
+    "date": 1764417660,
+    "text": "/ask@QuillbrookBot do you sell gift cards?",
+    "entities": [{"offset": 0, "length": 18, "type": "bot_command"}]
+  }
+}

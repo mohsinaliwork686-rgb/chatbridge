@@ -1,0 +1,11 @@
+{
+  "_fixture": "A successful Bot API response to sendMessage: {ok: true, result: Message}, from 'Making requests' on core.telegram.org/bots/api",
+  "ok": true,
+  "result": {
+    "message_id": 1366,
+    "from": {"id": 7000000001, "is_bot": true, "first_name": "Quillbrook help", "username": "QuillbrookBot"},
+    "chat": {"id": 1111111, "first_name": "Jo", "type": "private"},
+    "date": 1764417601,
+    "text": "The shop is open Monday to Saturday from 9am to 6pm."
+  }
+}

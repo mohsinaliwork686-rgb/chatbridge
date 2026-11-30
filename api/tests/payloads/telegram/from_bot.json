@@ -1,0 +1,11 @@
+{
+  "_fixture": "Telegram Update whose Message comes from a bot (User.is_bot true), from core.telegram.org/bots/api",
+  "update_id": 731450005,
+  "message": {
+    "message_id": 90,
+    "from": {"id": 3333333, "is_bot": true, "first_name": "OtherBot", "username": "other_bot"},
+    "chat": {"id": -1001234567890, "title": "Quillbrook riders", "type": "supergroup"},
+    "date": 1764417680,
+    "text": "/ask@QuillbrookBot when are you open?"
+  }
+}

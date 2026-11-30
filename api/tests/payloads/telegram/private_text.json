@@ -1,0 +1,11 @@
+{
+  "_fixture": "Telegram Update with a text Message in a private chat, from the Update, Message, User and Chat objects on core.telegram.org/bots/api",
+  "update_id": 731450001,
+  "message": {
+    "message_id": 1365,
+    "from": {"id": 1111111, "is_bot": false, "first_name": "Jo", "language_code": "en"},
+    "chat": {"id": 1111111, "first_name": "Jo", "type": "private"},
+    "date": 1764417600,
+    "text": "When are you open on Sunday?"
+  }
+}
