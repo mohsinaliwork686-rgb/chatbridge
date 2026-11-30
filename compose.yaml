@@ -1,0 +1,48 @@
+# docker compose up --build      chatbridge on http://localhost:8030, the demo page on http://localhost:8031
+#
+# The demo page is a made-up shop's home page with the widget's one script tag on it, served from a
+# different origin, as a real site would be. Out of the box the built-in FAQ answers. To put
+# grounded behind it instead, start grounded and pass its address from the shell:
+#   GROUNDED_URL=http://host.docker.internal:8000 docker compose up --build
+# Platform credentials, if you have them, are passed through the same way (see the README). Without
+# them the Slack, Telegram and Discord endpoints refuse every request and nothing is posted.
+# `docker compose down -v` also deletes the conversation log and the leads.
+
+services:
+  chatbridge:
+    build: ./api
+    image: chatbridge:local
+    environment:
+      CHATBRIDGE_GROUNDED_URL: ${GROUNDED_URL:-}
+      CHATBRIDGE_WIDGET_ORIGINS: http://localhost:8031,http://127.0.0.1:8031
+      CHATBRIDGE_SHADOW: ${CHATBRIDGE_SHADOW:-false}
+      CHATBRIDGE_SLACK_SIGNING_SECRET: ${CHATBRIDGE_SLACK_SIGNING_SECRET:-}
+      CHATBRIDGE_SLACK_BOT_TOKEN: ${CHATBRIDGE_SLACK_BOT_TOKEN:-}
+      CHATBRIDGE_TELEGRAM_SECRET_TOKEN: ${CHATBRIDGE_TELEGRAM_SECRET_TOKEN:-}
+      CHATBRIDGE_TELEGRAM_BOT_TOKEN: ${CHATBRIDGE_TELEGRAM_BOT_TOKEN:-}
+      CHATBRIDGE_DISCORD_PUBLIC_KEY: ${CHATBRIDGE_DISCORD_PUBLIC_KEY:-}
+    ports:
+      - "127.0.0.1:8030:8030"
+    volumes:
+      - chatbridge-data:/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  demo:
+    image: chatbridge:local
+    command: ["python", "-m", "http.server", "8031", "--bind", "0.0.0.0", "--directory", "/srv"]
+    volumes:
+      - ./demo:/srv:ro
+    ports:
+      - "127.0.0.1:8031:8031"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8031/', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    depends_on:
+      chatbridge:
+        condition: service_healthy
+
+volumes:
+  chatbridge-data:
