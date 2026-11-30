@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chatbridge"
+version = "0.1.0"
+description = "One answer core behind a website widget, Slack, Telegram and Discord, with sources under every answer and a handoff when the documents don't cover the question."
+
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Mohsin Ali" }]
+dependencies = [
+  "cryptography>=44",
+  "fastapi>=0.165",
+  "httpx>=0.28",
+  "pydantic>=2.9",
+  "uvicorn[standard]>=0.54",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.13"]
+
+[project.scripts]
+chatbridge = "chatbridge.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["chatbridge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+# Starlette 1.x would like httpx2 for its test client; httpx works the same for these tests.
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient` is deprecated"]
+
+[tool.ruff]
+line-length = 100
+src = ["chatbridge", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["chatbridge"]
+
+[tool.mypy]
+strict = true
+packages = ["chatbridge"]
