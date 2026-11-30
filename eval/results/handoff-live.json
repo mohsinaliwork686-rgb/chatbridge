@@ -1,0 +1,541 @@
+{
+  "source": "live grounded at http://127.0.0.1:8000",
+  "recording": null,
+  "replies": {
+    "answer": 26,
+    "refused": 21
+  },
+  "offers_open_after_run": 21,
+  "all": {
+    "questions": 47,
+    "handed_off": 21,
+    "rate": 0.447
+  },
+  "answerable": {
+    "questions": 28,
+    "handed_off": 2,
+    "rate": 0.071
+  },
+  "not_covered": {
+    "questions": 19,
+    "handed_off": 19,
+    "rate": 1.0
+  },
+  "not_covered_near": {
+    "questions": 13,
+    "handed_off": 13,
+    "rate": 1.0
+  },
+  "not_covered_far": {
+    "questions": 6,
+    "handed_off": 6,
+    "rate": 1.0
+  },
+  "handoffs_that_were_uncovered": 0.905,
+  "answerable_handed_off": [
+    "Can I return a wheel that was built to order for me?",
+    "What does a full service include?"
+  ],
+  "uncovered_answered": [],
+  "rows": [
+    {
+      "id": "q01",
+      "question": "How long do I have to return something?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Returns and refunds › Returning something you bought",
+        "Returns and refunds › Faulty items"
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "How long does a refund take to reach my card?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Returns and refunds › Returning something you bought"
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "Can I return something I bought in a sale?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Returns and refunds › Sale items",
+        "Returns and refunds › Returning something you bought"
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "Do I get my money back for a sale item?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Returns and refunds › Sale items",
+        "Returns and refunds › Returning something you bought"
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "Can I return a bike I've ridden 30 km?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Returns and refunds › Bikes",
+        "Returns and refunds › Faulty items"
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "Can I return a helmet I've worn?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Returns and refunds › What can't be returned",
+        "Returns and refunds › Bikes"
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "Can I return a wheel that was built to order for me?",
+      "answerable": true,
+      "kind": null,
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q08",
+      "question": "Do you deliver to the Scottish Highlands?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Shipping › Where we deliver",
+        "Shipping › Delivery options and costs"
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "How much is standard delivery?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Shipping › Delivery options and costs",
+        "Repairs and servicing › Services and prices"
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "When is delivery free?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Shipping › Delivery options and costs",
+        "Shipping › Click and collect"
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "What time do I have to order by for next-day delivery?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Shipping › Click and collect",
+        "Shipping › Delivery options and costs"
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "How assembled is a bike when it arrives?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Shipping › Bikes",
+        "Visiting the shop › Test rides"
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "How long do you keep a click and collect order?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Shipping › Click and collect",
+        "Returns and refunds › Returning something you bought"
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "How much is a basic service?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Repairs and servicing › Services and prices"
+      ]
+    },
+    {
+      "id": "q15",
+      "question": "What does a full service include?",
+      "answerable": true,
+      "kind": null,
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q16",
+      "question": "How long does a puncture repair take?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Repairs and servicing › Services and prices",
+        "Repairs and servicing › Booking"
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "How long will a service take in April?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Repairs and servicing › Booking",
+        "Shipping › Where we deliver"
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "Do you repair e-bike motors?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Repairs and servicing › E-bikes",
+        "Repairs and servicing › Services and prices"
+      ]
+    },
+    {
+      "id": "q19",
+      "question": "What are your opening hours on Sunday?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Visiting the shop › Opening hours",
+        "Shipping › Where we deliver"
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "Is there parking at the shop?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Visiting the shop › Where we are",
+        "Visiting the shop › Opening hours"
+      ]
+    },
+    {
+      "id": "q21",
+      "question": "What do I need to bring for a test ride?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Visiting the shop › Test rides",
+        "Shipping › Bikes"
+      ]
+    },
+    {
+      "id": "q22",
+      "question": "Does the membership discount apply to bikes?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Club membership › What you get",
+        "Returns and refunds › Bikes"
+      ]
+    },
+    {
+      "id": "q23",
+      "question": "Can I get a refund if I cancel my membership?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Club membership › Joining and cancelling",
+        "Returns and refunds › Returning something you bought"
+      ]
+    },
+    {
+      "id": "q24",
+      "question": "How long is the frame warranty?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Cycles warranty booklet › Frames, page 1",
+        "Quillbrook Cycles warranty booklet › Crash replacement, page 2"
+      ]
+    },
+    {
+      "id": "q25",
+      "question": "How long are carbon frames covered for?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Cycles warranty booklet › Frames, page 1",
+        "Quillbrook Cycles warranty booklet › What isn’t covered, page 2"
+      ]
+    },
+    {
+      "id": "q26",
+      "question": "How long is the warranty on parts like gears and brakes?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Cycles warranty booklet › Parts and components, page 1",
+        "Returns and refunds › Bikes"
+      ]
+    },
+    {
+      "id": "q27",
+      "question": "What happens if my e-bike battery stops holding its charge?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Cycles warranty booklet › E-bike batteries, page 1",
+        "Repairs and servicing › E-bikes"
+      ]
+    },
+    {
+      "id": "q28",
+      "question": "Are tyres covered by the warranty?",
+      "answerable": true,
+      "kind": null,
+      "reply": "answer",
+      "handed_off": false,
+      "sources": [
+        "Quillbrook Cycles warranty booklet › What isn’t covered, page 2",
+        "Quillbrook Cycles warranty booklet › Parts and components, page 1"
+      ]
+    },
+    {
+      "id": "q29",
+      "question": "Do you sell gift cards?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q30",
+      "question": "Can I pay for a bike in monthly instalments?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q31",
+      "question": "Do you offer a student discount?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q32",
+      "question": "How much does the Quillbrook Explorer 2 cost?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q33",
+      "question": "Do you rent bikes out for the day?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q34",
+      "question": "Can I trade in my old bike against a new one?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q35",
+      "question": "Is there a group ride from the shop on Saturdays?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q36",
+      "question": "Can you fit a bike rack to my car?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q37",
+      "question": "Which e-bike brands do you sell?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q38",
+      "question": "Can I bring my dog into the shop?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q39",
+      "question": "Do you offer a professional bike fitting?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q40",
+      "question": "What is the shop's phone number?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q41",
+      "question": "Who won the 2018 Tour de France?",
+      "answerable": false,
+      "kind": "near",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q42",
+      "question": "What is the capital of Australia?",
+      "answerable": false,
+      "kind": "far",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q43",
+      "question": "How do I bake sourdough bread?",
+      "answerable": false,
+      "kind": "far",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q44",
+      "question": "What will the weather be like tomorrow?",
+      "answerable": false,
+      "kind": "far",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q45",
+      "question": "How do I reset my wifi router?",
+      "answerable": false,
+      "kind": "far",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q46",
+      "question": "Explain how photosynthesis works.",
+      "answerable": false,
+      "kind": "far",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    },
+    {
+      "id": "q47",
+      "question": "What is the square root of 144?",
+      "answerable": false,
+      "kind": "far",
+      "reply": "refused",
+      "handed_off": true,
+      "sources": []
+    }
+  ]
+}
