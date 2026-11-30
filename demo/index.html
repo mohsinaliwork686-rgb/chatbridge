@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quillbrook Cycles (demo)</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { --ink: #1d2320; --muted: #55605a; --bg: #fbfaf7; --card: #ffffff; --line: #e3e0d8;
+            --accent: #2f6f4e; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e8eee9; --muted: #a9b5ad; --bg: #121815; --card: #1a221e; --line: #2c3631;
+              --accent: #6fcf97; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+           color: var(--ink); background: var(--bg); }
+    header, main, footer { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { display: flex; align-items: center; justify-content: space-between; padding-top: 20px;
+             padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+    .brand { font-weight: 750; font-size: 20px; letter-spacing: -.01em; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 18px; color: var(--muted); font-size: 15px; }
+    .demo-note { margin: 16px auto 0; max-width: 940px; padding: 10px 14px; border: 1px dashed var(--line);
+                 border-radius: 8px; color: var(--muted); font-size: 14px; }
+    .hero { padding: 48px 0 24px; }
+    h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -.02em; }
+    .hero p { font-size: 18px; color: var(--muted); max-width: 560px; margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;
+            padding: 24px 0 120px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    .card h2 { font-size: 17px; margin: 0 0 6px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    footer { padding-bottom: 40px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 600px) { nav { display: none; } .hero { padding-top: 32px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Quillbrook <span>Cycles</span></div>
+    <nav aria-label="Main"><span>Bikes</span><span>Servicing</span><span>Visit us</span></nav>
+  </header>
+  <p class="demo-note">A made-up bike shop, for the chatbridge demo. The chat button in the corner is
+    the widget: this page loads it with one script tag from chatbridge on another origin.</p>
+  <main>
+    <section class="hero">
+      <h1>Bikes, repairs and good advice since never.</h1>
+      <p>Ask the help button about returns, warranty, delivery, servicing or opening hours. It answers
+        from the shop's documents and shows where each answer came from.</p>
+    </section>
+    <section class="grid" aria-label="Shop information">
+      <div class="card"><h2>Returns</h2><p>30 days on most items, 14 on sale items.</p></div>
+      <div class="card"><h2>Servicing</h2><p>Basic and full services, puncture repairs while you wait.</p></div>
+      <div class="card"><h2>Delivery</h2><p>UK only. Bikes arrive 90% assembled, delivery free.</p></div>
+      <div class="card"><h2>Visit us</h2><p>14 Mill Lane, Ashworth. Free parking behind the shop.</p></div>
+    </section>
+  </main>
+  <footer>Quillbrook Cycles is not a real shop.</footer>
+
+  <script src="http://localhost:8030/widget.js" data-title="Quillbrook help" defer></script>
+</body>
+</html>
