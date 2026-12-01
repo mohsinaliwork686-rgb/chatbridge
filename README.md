@@ -14,6 +14,11 @@ from [grounded](https://github.com/mohsinaliwork686-rgb/grounded) (cited, checke
 your documents) or from a small built-in FAQ for the demo. Signature checks, latency per channel
 and the handoff rate were measured, and the results are below.
 
+**Result:** 54 signature cases (valid, invalid, missing and stale requests from Slack, Telegram
+and Discord) all pass; in front of grounded, chatbridge adds roughly 10 to 30 ms to grounded's
+own time, and it handed off 21 of 47 labelled questions, including all 19 the documents don't
+cover. [How it was measured](#what-the-measurements-found)
+
 ![The chat widget on a made-up bike shop's page. Asked "Can I return a bike I've ridden 30 km?",
 it answers that a bike can be returned within 30 days if ridden less than 50 km, and lists two
 sources under the answer, Returns and refunds › Bikes and › Faulty items, the first opened to show
@@ -181,6 +186,25 @@ uncovered question got an answer. The 2 answerable ones ("What does a full servi
 own measurement: chatbridge hands off when grounded refuses, so its handoff rate is grounded's
 refusal rate, and grounded's threshold is where to tune it. With an API key, grounded can also
 refuse after Claude reads the passages, which would add handoffs; that wasn't measured.
+
+## What broke
+
+- **Teams couldn't be built properly.** There was no Microsoft tenant for the build, and the plan
+  said Teams would be built only if it could be done properly without one. Microsoft's own pages
+  settled it: creating multi-tenant bots was deprecated after 31 July 2025, a new single-tenant
+  bot gets its token from its own tenant, and the Bot Framework Emulator works only with
+  multi-tenant bots, which can no longer be created. A route that passes its own tests but has
+  never been reachable by Teams would be a stub, so there is no Teams route, and
+  [docs/teams.md](docs/teams.md) says what building it would take.
+- **Telegram's documentation wouldn't load.** `core.telegram.org` refused the connection from the
+  machine chatbridge was built on. The Bot API page was read through a text-only reader proxy
+  instead, and the object fields were checked against a machine-readable copy of the same page
+  (Bot API 10.5). The [test payloads' README](api/tests/payloads/README.md) says so.
+- **Earlier latency runs measured the machine too.** Two earlier runs of the whole script gave
+  built-in medians from 4 to 17 ms; the slower one overlapped a type-check of the whole project,
+  and its slowest acknowledgement was 298 ms. Live grounded moved between runs as well, because
+  its sentence checker competes for the CPU. The replayed recording is the stable comparison: its
+  medians stayed within 25 ms across the runs, and the 10 to 30 ms above comes from it.
 
 ## What it doesn't promise
 
